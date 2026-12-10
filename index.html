@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEERA MART - VEERA YADAV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">VEERA <span>MART</span></div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <button onclick="window.searchProducts()">Search</button>
+    </div>
+
+    <div class="header-buttons">
+        <button onclick="window.showLogin()">Login</button>
+        <button onclick="window.showCart()">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+        <button onclick="window.showOrders()">📦 My Orders</button>
+    </div>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#products">Products</a>
+    <a href="#footer">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to VEERA MART</h1>
+    <h2>Your One Stop Online Shopping Store</h2>
+    <p>Discover amazing products at amazing prices.</p>
+    <a href="#products"><button>Shop Now</button></a>
+</section>
+
+<section id="categories">
+    <h2>Shop By Categories</h2>
+
+    <div class="category-container">
+        <div class="category-card">📱 Electronics</div>
+        <div class="category-card">👟 Fashion</div>
+        <div class="category-card">⌚ Accessories</div>
+        <div class="category-card">🎒 Lifestyle</div>
+    </div>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+    <div id="productList" class="product-grid"></div>
+</section>
+
+<footer id="footer">
+    <h2>VEERA MART</h2>
+    <p>Created by VEERA YADAV</p>
+    <p>Thank you for shopping with us!</p>
+    <p>© 2026 VEERA MART. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
